@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Coming Soon</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <div class="theme-toggle" id="themeToggle" title="Toggle Theme">🌙</div>
+
+  <div class="container fade">
+    <h1 class="brand">MyStartup</h1>
+    <p class="tagline">Something awesome is coming soon!</p>
+
+    <div class="countdown" id="countdown">
+      <div><span id="days">00</span><small>Days</small></div>
+      <div><span id="hours">00</span><small>Hours</small></div>
+      <div><span id="minutes">00</span><small>Minutes</small></div>
+      <div><span id="seconds">00</span><small>Seconds</small></div>
+    </div>
+
+    <form id="subscribeForm">
+      <input type="email" id="email" placeholder="Enter your email" required />
+      <button type="submit" id="submitBtn">Notify Me</button>
+    </form>
+
+    <div id="formMessage" class="form-message"></div>
+
+    <div class="social-icons">
+      <a href="#" class="facebook" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+      <a href="#" class="linkedin" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+      <a href="#" class="github" title="GitHub"><i class="fab fa-github"></i></a>
+      <a href="#" class="instagram" title="Instagram"><i class="fab fa-instagram"></i></a>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
